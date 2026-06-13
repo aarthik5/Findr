@@ -1,0 +1,71 @@
+ 
+GUIDELINES FOR PREPARATION OF REPORT for MCA 
+Major Project: Project Progress Evaluations (PPE - I & PPE - II)  
+ 
+• The project report should be prepared with 1.5 line spacing with A4 size page 
+set-up printed on both sides . The margin should be – Left 1.25”, Right 1”, Top 
+and Bottom 0.75”. 
+• For rest of the details refer to the Notification from Nitte DU regarding Font Size 
+and Style enclosed at the end of this PDF. 
+• Submit the soft copy of the report in PDF format through email to the 
+respective guides. 
+• The report should contain the following: 
+i. Front cover (as per the template) 
+ii. Inner cover (as per the template) 
+iii. Project certificate ( either internal or external, whichever is applicable , as 
+per the template) 
+iv. The report can be organized as follows – 
+a) Acknowledgement 
+b) Abstract 
+c) List of Figures 
+d) List of Tables 
+e) Nomenclature 
+f) Table of Content 
+g) Chapters - can include – Introduction, Literature review, Work done. 
+Organize this int o required number of chapters in consultation with 
+the guide(s), Some Conclusions drawn (if any) and References. 
+h) Appendices (if required) 
+• Chapters to be numbered in Arabic (eg. 1, 2 etc.). The chap ter sections and 
+subsections be numbered as 2.1, 2. 2 etc., and 2.1.1, 2.5.1 etc., respectively.  
+• The body of the text of the Chapters must be  fully justified wi th a font size 12, 
+chapter title centered with a font size of 18, section numbers font size 16, sub 
+section numbers font size 14 and both must be left justified.  
+• Figures and tables, must be included in the respective chapters and must b e 
+numbered chapter wise eg. Fig. 2.1 Block diagram of a serial binary adder etc. 
+Similarly, Table 3.1 Flow properties of fluid etc.  
+• References should be numbered serially in the order of their occurrence in the 
+text and their numbers should be indicated wi thin square brackets eg. [10] etc. In 
+the reference section, they should be listed as follows –  
+i. Journal /  Conference papers : David, A.B., Pan dit, M.M. and Sinha, B.K., 
+"Measurement of surface viscosity by tensiometric methods", Chem. Engng Sci. , 47, 
+(Name of the conference and Place), 1991, pp 31-45.  
+ii. Books: Doraiswamy, L.K. and Sharma, M.M., "Heterogeneous Reactions- Vol 1", Wiley, 
+New York, 1984, pp 89-90.  
+iii. Theses/Dissertations: - Pradhan, S.S., "Hydrodynamic and  mass transfer 
+characteristics of packed extraction columns" , Ph. D. Thesis, 1992, University of  
+Manchester, Manchester, U.K..  
+iv. Electronic sources (web material and the like): Give the complete web address    For 
+eg. http://www.apastyle.org/elecsource.html  
+ 
+ 
+• Use only SI units . All equations used must be numbered in decimal form, 
+corresponding to the chapter in which it is used, eg., V = IZ     ---------- (3.2). 
+• Project report should be brief. Verbatim reproduction of material available 
+elsewhere should be strictly avoided.  
+• Organize the report properly based on the technical content and work carried out 
+till date. Avoid spelling an d typing errors. Cite references properly giving due 
+credit to concerned person, agency or organizations, whose wo rk has been used 
+for preparation of the report.  
+• The number of pages is around 50.  
+• The report needs to be properl y checked by the concerned g uide and 
+needs to be approved, before submission for evaluation.  
+ 
+GUIDELINES FOR MCA Major Project,   
+Project Progress Evaluations (PPE - I & PPE - II) 
+SEMINAR PRESENTATION 
+ 
+➢ Presentation time:  20 minutes 
+➢ Question & Answer: 10 minutes  
+➢ Presentation mode: PPE - I (Online); PPE - II (Offline) 
+ 
+* * * * * 

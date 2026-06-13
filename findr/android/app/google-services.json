@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079476410923",
+    "project_id": "findr-783e5",
+    "storage_bucket": "findr-783e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079476410923:android:33385ac190438bc7ba686e",
+        "android_client_info": {
+          "package_name": "com.example.findr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP6byJ0LgRt_buZzFLWNK6pThABXHtPAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

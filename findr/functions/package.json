@@ -1,0 +1,13 @@
+{
+  "name": "findr-functions",
+  "description": "Cloud Functions for Findr campus lost & found app",
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^5.0.0"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "private": true
+}

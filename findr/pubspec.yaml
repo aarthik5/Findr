@@ -1,0 +1,69 @@
+name: findr
+description: "Campus Lost & Found Mobile App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+  firebase_storage: ^12.4.5
+  firebase_messaging: ^15.2.5
+  cloud_functions: ^5.3.5
+
+  # Maps & Location
+  google_maps_flutter: ^2.12.1
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+
+  # Media
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+  google_mlkit_text_recognition: ^0.14.0
+  image: ^4.5.3
+  path_provider: ^2.1.5
+
+  # State Management
+  provider: ^6.1.2
+
+  # UI
+  google_fonts: ^6.2.1
+  pin_code_fields: ^8.0.1
+  flutter_rating_bar: ^4.0.1
+  shimmer: ^3.0.0
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  timeago: ^3.7.0
+
+  cupertino_icons: ^1.0.8
+  record: ^6.2.1
+  just_audio: ^0.10.5
+  permission_handler: ^12.0.1
+  video_player: ^2.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
